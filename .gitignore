@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.venv/
+env/
+
+airflow/logs/
+tmp/
+checkpoints/
+spark-warehouse/
+
+.idea/
+.vscode/
+
+.env
